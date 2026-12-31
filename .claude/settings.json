@@ -1,0 +1,13 @@
+{
+  "extraKnownMarketplaces": {
+    "quant-strategies": {
+      "source": {
+        "source": "github",
+        "repo": "Carm1ne6/quant-strategies"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "quant-strategies@quant-strategies": true
+  }
+}
